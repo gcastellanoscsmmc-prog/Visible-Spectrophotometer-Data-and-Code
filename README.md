@@ -55,7 +55,7 @@ The DIY absorbance values are **apparent absorbance** estimates derived from dar
 
 If you use the dataset or spectral photographs from this repository, please cite the accompanying preprint and acknowledge this repository as the source of the files.
 
-Castellanos, G.; Lemus-Lone, M.; Escobar-Sánchez, H.; Solís-Portillo, J. (2026). *Performance and Limitations of a 3D-Printed, Camera-Based DIY Spectrophotometer for Analytical Chemistry Education*. ChemRxiv. https://doi.org/10.26434/chemrxiv.15012297/v1
+Castellanos, G.; Lemus-Lone, M.; Escobar-Sánchez, H.; Solís-Portillo, J. (2026). Performance and Limitations of a 3D-Printed, Camera-Based DIY Spectrophotometer for Analytical Chemistry Education. *ChemRxiv*. https://doi.org/10.26434/chemrxiv.15012297/v1
 
 ## Licenses and third-party materials
 
